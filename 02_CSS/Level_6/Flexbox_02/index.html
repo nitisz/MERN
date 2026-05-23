@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        body{
+            background-color: rgb(152, 152, 247);
+        }
+        #container{
+            height: 400px;
+            width: 400px;
+            border: 3px solid black;
+            border-radius: 10px;
+            background-color: antiquewhite;
+
+            display: flex;
+            flex-direction: column-reverse;
+
+        }
+        .box{
+            height: 60px;
+            width: 60px;
+            background-color: palevioletred;
+            margin: 5px;
+            border: 1.5px solid black;
+            text-align: center;
+            font-weight: 900;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="background-color: aliceblue;">FLEXBOX CONTAINER</h1>
+    <div id="container">
+        <div id="box1" class="box">1</div>
+        <div id="box2" class="box">2</div>
+        <div id="box3" class="box">3</div>
+        <div id="box4" class="box">4</div>
+    </div>
+
+    
+</body>
+</html>
